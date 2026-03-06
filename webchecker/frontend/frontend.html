@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StatusFlow</title>
+    <link rel="icon" type="image/png" href="logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Orbitron:wght@500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="header-top">
+                <img src="logo.png" alt="StatusFlow Logo" class="logo">
+                <div>
+                    <h1>StatusFlow3000</h1>
+                    <p class="subtitle">Effortless uptime tracking. A cleaner, faster way to monitor your favorite corners of the web.</p>
+                </div>
+            </div>
+        
+        <!-- Input section -->
+        <div class="input-section">
+            <input type="text" id="urlInput" placeholder="Enter website URL (e.g., https://example.com)">
+            <button id="addBtn">Add Website</button>
+            <button id="checkBtn">Check All</button>
+        </div>
+        
+        <div id="statusMessage" class="status-banner checking">Loading websites...</div>
+
+        <div class="meta-row">
+            <div id="nextCheckTimer" class="timer-chip">Next auto-check in --:--</div>
+            <div class="stats-row">
+                <div class="stat-chip">Total <span id="statTotal">0</span></div>
+                <div class="stat-chip up">Up <span id="statUp">0</span></div>
+                <div class="stat-chip down">Down <span id="statDown">0</span></div>
+            </div>
+        </div>
+
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Website</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="websitesTableBody">
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <script src="app.js" defer></script>
+</body>
+</html>
