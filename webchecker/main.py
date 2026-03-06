@@ -69,6 +69,7 @@ def load_websites() -> list[str]:
 
 
 def save_websites() -> None:
+    DATA_FILE.parent.mkdir(parents=True, exist_ok=True)
     DATA_FILE.write_text(json.dumps(list_website, indent=2), encoding="utf-8")
 
 
